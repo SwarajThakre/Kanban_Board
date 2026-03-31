@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Kanban Board</title>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <h1 class="left">Kanban Board</h1>
+        <button class="right" type="button" id="addButton">Add Task</button>
+      </nav>
+      <section class="board">
+        <div class="column">
+          <div class="heading">
+            <h2 class="column-title">To Do</h2>
+            <h3 id="count" class="count">Count:</h3>
+          </div>
+        </div>
+        <div class="column">
+          <div class="heading">
+            <h2 class="column-title">In Progress</h2>
+            <h3 id="countProgress" class="count">Count:</h3>
+          </div>
+        </div>
+        <div class="column">
+          <div class="heading">
+            <h2 class="column-title">Done</h2>
+            <h3 id="countDone" class="count">Count:</h3>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

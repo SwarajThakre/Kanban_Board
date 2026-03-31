@@ -1,0 +1,197 @@
+/* Dark Theme CSS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* color variables */
+  --bg-primary: #1a1a1a;
+  --bg-secondary: #2d2d2d;
+  --bg-tertiary: #3a3a3a;
+  --text-primary: #ffffff;
+  --text-secondary: #b0b0b0;
+  --border-color: #404040;
+  --accent-color: #6366f1;
+  --accent-hover: #7c3aed;
+  --danger-color: #ef4444;
+  --success-color: #10b981;
+
+  /* padding variables */
+  --nav-padding: 15px 30px;
+  --section-padding: 15px 30px;
+  --padding-s: 5px;
+  --padding-m: 10px;
+  --padding-l: 15px;
+  --padding-xl: 20px;
+  --padding-xxl: 30px;
+
+  /* border radius variables */
+  --border-radius-s: 5px;
+  --border-radius-m: 10px;
+  --border-radius-l: 15px;
+  --border-radius-xl: 20px;
+  --border-radius-xxl: 30px;
+
+  /* font size variables */
+  --font-size-s: 12px;
+  --font-size-m: 14px;
+  --font-size-l: 16px;
+  --font-size-xl: 18px;
+  --font-size-xxl: 20px;
+
+  /* font weight variables */
+  --font-weight-s: 300;
+  --font-weight-m: 400;
+  --font-weight-l: 500;
+  --font-weight-xl: 600;
+  --font-weight-xxl: 700;
+
+  /* margin variables */
+  --margin-s: 5px;
+  --margin-m: 10px;
+  --margin-l: 15px;
+  --margin-xl: 20px;
+  --margin-xxl: 30px;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+  -webkit-transition:;
+  -moz-transition:;
+  -ms-transition:;
+  -o-transition:;
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: var(--padding-xl);
+}
+
+/* Navigation Bar Styles */
+nav {
+  background-color: var(--bg-secondary);
+  padding: var(--nav-padding);
+  border-radius: var(--border-radius-m);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--margin-xxl);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--border-color);
+  -webkit-border-radius: var(--border-radius-m);
+  -moz-border-radius: var(--border-radius-m);
+  -ms-border-radius: var(--border-radius-m);
+  -o-border-radius: var(--border-radius-m);
+}
+
+.title {
+  font-size: var(--font-size-xxl);
+  font-weight: var(--font-weight-xxl);
+  color: var(--text-primary);
+  letter-spacing: 0.5px;
+}
+
+.left {
+  font-size: var(--font-size-xxl);
+  font-weight: var(--font-weight-xxl);
+  color: var(--text-primary);
+  letter-spacing: 0.5px;
+}
+
+.right {
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: var(--font-size-xl);
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: var(--font-weight-xl);
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.3);
+  -webkit-border-radius: 6px;
+  -moz-border-radius: 6px;
+  -ms-border-radius: 6px;
+  -o-border-radius: 6px;
+  -webkit-transition: all 0.3s ease;
+  -moz-transition: all 0.3s ease;
+  -ms-transition: all 0.3s ease;
+  -o-transition: all 0.3s ease;
+}
+
+.right:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4);
+}
+
+.right:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(99, 102, 241, 0.2);
+}
+
+/* Kanban Board Styles */
+.board {
+  display: flex;
+  justify-content: space-between;
+  flex-grow: 1;
+  gap: 20px;
+  padding: var(--section-padding);
+}
+
+.column {
+  background-color: var(--bg-secondary);
+  flex-grow: 1;
+  border-radius: 8px;
+  padding: var(--padding-xl);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--margin-l);
+  padding-bottom: var(--padding-m);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.column-title {
+  color: var(--text-primary);
+  font-size: var(--font-size-l);
+  font-weight: var(--font-weight-l);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+.count {
+  color: var(--text-secondary);
+  font-size: var(--font-size-m);
+  font-weight: var(--font-weight-m);
+  margin: 0;
+}
+
+.column-content {
+  min-height: 200px;
+  padding: var(--padding-m);
+  border-radius: 6px;
+  background-color: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  -webkit-border-radius: 6px;
+  -moz-border-radius: 6px;
+  -ms-border-radius: 6px;
+  -o-border-radius: 6px;
+}
